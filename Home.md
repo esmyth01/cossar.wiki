@@ -5,7 +5,7 @@ WEB 210 and ITC 210
 
 
     01) [CoSSar Client Interview](https://docs.google.com/document/d/1g3KtQAOCB8F-16-bqfEp81pGuOrwsiv5gB1zPk1H1Xk/mobilebasic)
-    02a) Client Staging Area
+    02a) [Client Staging Area](https://github.com/esmyth01/cossar/wiki)
     02b) Development Staging Server
     03) Project Proposal
     04) Project Schedule
