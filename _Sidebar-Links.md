@@ -4,9 +4,9 @@
 
 Development Staging Server
 
-Project Proposal
+[Project Proposal](https://docs.google.com/document/d/1kyqx-8ypv1DZ53dxDA3hxeZGQBDfPGNKce5YJFBGKGw/edit?usp=sharing)
 
-Project Schedule
+[Project Schedule](https://docs.google.com/document/d/1-cfT6BrZm6NeQjADMRXwAVNie--NituAhd94hTAFxj0/edit?usp=sharing)
 
 Information Architecture
 
