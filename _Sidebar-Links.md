@@ -6,7 +6,7 @@
 
 [Project Schedule](https://docs.google.com/document/d/1-cfT6BrZm6NeQjADMRXwAVNie--NituAhd94hTAFxj0/edit?usp=sharing)
 
-Information Architecture
+[Information Architecture](https://docs.google.com/document/d/1610SE4LI9CIBAe9YPjNQTW4XL2kpSBRXrQTGXGEE6N0/edit?usp=sharing)
 
 Content Layout (Wireframes)
 
