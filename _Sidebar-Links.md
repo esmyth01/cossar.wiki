@@ -8,7 +8,7 @@
 
 [Information Architecture](https://drive.google.com/file/d/0Bwl_hRIDwRztMXU0OXRlSks2RTQ/view?usp=sharing)
 
-[Content Layout {Wireframes}](https://drive.google.com/file/d/0B1wtI_YUZsiFM3pEUi15NGtuSTQ/view?usp=sharing)
+[Content Layout {Wireframes}](https://drive.google.com/folderview?id=0Bwl_hRIDwRztMmhMUDEtR29CNU0&usp=sharing)
 
 Visual Design Studies
 
