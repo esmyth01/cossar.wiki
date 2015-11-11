@@ -10,7 +10,9 @@
 
 [Content Layout {Wireframes}](https://drive.google.com/folderview?id=0Bwl_hRIDwRztMmhMUDEtR29CNU0&usp=sharing)
 
-Visual Design Studies
+[Visual Design Study 1](https://drive.google.com/folderview?id=0Bwl_hRIDwRztSVpyS0xEa3dEWHc&usp=sharing)
+
+Visual Design Study 2
 
 Design Specifications & Visual Assets
 
