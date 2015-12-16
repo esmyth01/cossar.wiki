@@ -14,4 +14,5 @@
 
 [Design Specifications & Visual Assets](https://drive.google.com/folderview?id=0Bwl_hRIDwRztSVpyS0xEa3dEWHc&usp=sharing)
 
+[Staging Server Site](52.88.123.0)
 Final Presentation 
