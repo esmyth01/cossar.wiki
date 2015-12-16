@@ -10,7 +10,6 @@ Target URL: http://cossar.uw.edu
 Email: <chussein@uw.edu>  
 Phone: 206-543-8524
 
-
 Developers: Evan Smyth, Kim Stewart  
 Designers: Nectar Shakir, Brian Baker
 
