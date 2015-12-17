@@ -16,7 +16,7 @@
 
 [Visual Assets](https://drive.google.com/folderview?id=0Bwl_hRIDwRzteHE3aS1vYTdyZEU&usp=sharing)
 
-[CoSSaR WordPress Guide](https://drive.google.com/file/d/0Bwl_hRIDwRztT0RCZ09lSGRWZXM/view?usp=sharing)
+[WordPress Guide](https://drive.google.com/file/d/0Bwl_hRIDwRztT0RCZ09lSGRWZXM/view?usp=sharing)
 
 [Staging Server Site](http://52.88.123.0)
 
