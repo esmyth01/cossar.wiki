@@ -12,7 +12,7 @@
 
 [Visual Design Study](https://drive.google.com/folderview?id=0Bwl_hRIDwRztSVpyS0xEa3dEWHc&usp=sharing)
 
-[Design Specifications & Visual Assets](https://drive.google.com/folderview?id=0Bwl_hRIDwRztSVpyS0xEa3dEWHc&usp=sharing)
+[Design Specifications & Visual Assets](https://drive.google.com/folderview?id=0Bwl_hRIDwRzteUNpZDB2aHJwckE&usp=sharing)
 
 [Staging Server Site](http://52.88.123.0)
 
