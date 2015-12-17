@@ -15,4 +15,7 @@ Designers: Nectar Shakir, Brian Baker
 
 Students enrolled in the Advanced Web Design class in Seattle Central Community College’s Department of Information Technology, have been asked by Center for Collaborative Systems for Safety and Regional Resilience, the Client, to produce and develop an informational website with a Content Management System (WordPress).  This project is intended to showcase the services of Center for Collaborative Systems for Safety and Regional Resilience to be viewed by past, present and future students, collaborators and employers.
 
-Site deliverables, including style guides and WordPress guide are located in the sidebar.
+Site deliverables are located in the sidebar. Essential 'hand-off' information includes:
+-Design Specifications
+-Visual Assets
+-WordPress Guide
