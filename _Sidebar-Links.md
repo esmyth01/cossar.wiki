@@ -1,4 +1,4 @@
-## Deliverables
+### Deliverables
 [CoSSar Client Interview](https://docs.google.com/document/d/1g3KtQAOCB8F-16-bqfEp81pGuOrwsiv5gB1zPk1H1Xk/edit?usp=sharing)
 
 [Client Staging Area](https://github.com/esmyth01/cossar/wiki)
@@ -15,12 +15,12 @@
 
 [Design Specifications](https://drive.google.com/folderview?id=0Bwl_hRIDwRzteUNpZDB2aHJwckE&usp=sharing)
 
-## Hand-off Packet
+[Staging Server Site](http://52.88.123.0)
+
+### Hand-off Packet
 
 [Visual Assets](https://drive.google.com/folderview?id=0Bwl_hRIDwRzteHE3aS1vYTdyZEU&usp=sharing)
 
 [WordPress Guide](https://drive.google.com/file/d/0Bwl_hRIDwRztT0RCZ09lSGRWZXM/view?usp=sharing)
-
-[Staging Server Site](http://52.88.123.0)
 
 [Final Website](http://depts.washington.edu/cossar/wp/) 
