@@ -21,6 +21,6 @@
 
 [Visual Assets](https://drive.google.com/folderview?id=0Bwl_hRIDwRzteHE3aS1vYTdyZEU&usp=sharing)
 
-[WordPress Guide](https://drive.google.com/file/d/0Bwl_hRIDwRztT0RCZ09lSGRWZXM/view?usp=sharing)
+[WordPress Guide](https://docs.google.com/document/d/1q87B1I-GEc6l0e2dR0MIjWfRdX2l1BOCb9SEufgbF0M/edit?usp=sharing)
 
 [Final Website](http://depts.washington.edu/cossar/wp/) 
