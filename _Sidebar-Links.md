@@ -14,12 +14,12 @@
 
 [Design Specifications](https://drive.google.com/folderview?id=0Bwl_hRIDwRzteUNpZDB2aHJwckE&usp=sharing)
 
+## Hand-off Packet
+
 [Visual Assets](https://drive.google.com/folderview?id=0Bwl_hRIDwRzteHE3aS1vYTdyZEU&usp=sharing)
 
 [WordPress Guide](https://drive.google.com/file/d/0Bwl_hRIDwRztT0RCZ09lSGRWZXM/view?usp=sharing)
 
 [Staging Server Site](http://52.88.123.0)
 
-Final Website 
-
-Hand-off Packet
+[Final Website](http://depts.washington.edu/cossar/wp/) 
